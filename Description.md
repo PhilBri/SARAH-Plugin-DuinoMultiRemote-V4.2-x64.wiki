@@ -1,11 +1,11 @@
-### DuinoMultiRemote
+## DuinoMultiRemote
 
 Est un plugin de démonstration permettant à **S.A.R.A.H** d'interagir avec une carte **Arduino** afin d'en commander les "objets" ou composants pouvant y êtres sont connectés.
 
 Toutefois, dans la plupart des montages, les retours d'états de l'arduino ne sont pas en temps-réel et il faut donc envoyer régulièrement des requêtes - en les planifiant éventuellement avec des ``CRON's`` ou des ``Timers`` - 
 pour en déterminer les valeurs.
 
-#### Le but de ce module étant de valider:
+### Le but de ce module étant de valider:
 
 * La communication temps-réel avec **S.A.R.A.H**
 * Le rafraîchissement de portlet.
@@ -28,7 +28,7 @@ pour en déterminer les valeurs.
 
 * La commande vocale intégrée à **S.A.R.A.H**
 
-#### Afin de commander:
+#### Pour commander:
 
   * Une LED
     * Fonction ON/OFF
@@ -38,11 +38,39 @@ pour en déterminer les valeurs.
     * Fonction ON/OFF
     * Sélection des couleurs via ``colopicker`` intégré au portlet.
 
-  * Un display LCD
-    * Etat général (ON/OFF).
-    * Valeur du dimming de la LED.
+  * L'arrêt et la remise en fonction du dispositif complet
+
+----
+
+### Affichage Portlet
+
+Le portlet, mis à jour en temps réel vous affichera les valeurs:
+
+  * De la LED.
+    * Statut
+    * Valeur de dimming
+  * De la LED RGB.
+    * Statut
     * Valeurs des composantes RGB.
-    * Etat des LED's
+  * Du colorpicker.
+  * Du potentiomètre.
+    * Statut
+    * Valeur de la résistance (en %).
+  * Du dipositif complet.
+    * Statut.
+    * Nombre de cycles d'allumage/extinction.
+
+----
+
+### Affichage Arduino:
+
+L'Arduino peut être équipé d'un écran LCD multiligne qui pourra afficher:
+
+  * Etat général (ON/OFF).
+  * Valeur du dimming de la LED.
+  * Valeurs des composantes RGB.
+  * Etat des 2 LED's (ON/OFF).
+  * Valeur de la résistance du potentiomètre.
 
 > La plupart des montages à base d'Arduino, sont réalisés dans un but pédagogique.
 Ce plugin relève de cette même volontée et devrait vous permettre de mesurer les possibilités d'interaction entre l'**Arduino** et **S.A.R.A.H**.
