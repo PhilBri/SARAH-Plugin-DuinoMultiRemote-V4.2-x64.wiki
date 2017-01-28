@@ -1,4 +1,4 @@
-# <img src="https://github.com/PhilBri/SARAH-Plugin-DuinoMultiRemote-V4.2-x64/blob/master/www/images/duinologowhite.png" style="border:0px" /> DuinomultiRemote
+# <img src="https://github.com/PhilBri/SARAH-Plugin-DuinoMultiRemote-V4.2-x64/blob/master/www/images/duinologowhite.png" style="border:0px" /> DuinoMultiRemote
 
 ### Real-time voice control of your Arduino with [S.A.R.A.H.](http://encausse.net/s-a-r-a-h)
 
