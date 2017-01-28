@@ -7,7 +7,7 @@ pour en déterminer les valeurs.
 
 #### Le but de ce module étant de valider:
 
-* La communication temps-réel avec ``S.A.R.A.H``
+* La communication temps-réel avec **S.A.R.A.H**
 * Le rafraîchissement de portlet.
 
 #### En agissant interactivement depuis:
