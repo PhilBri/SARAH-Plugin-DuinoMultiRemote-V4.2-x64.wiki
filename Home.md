@@ -13,8 +13,8 @@ on top of:
 ### Table des matières:
 
 - [**Description**](Description)
-- [**Fonctionnement**](#fonc)
-  - [Code](#code)
+- [**Fonctionnement**](Fonctionnement)
+  - [Code](Code)
   - [Principe](#princ)
   - [Récapitulatif des fonctionnalités](#recap)
   - [Requêtes HTTP](#req)
