@@ -5,12 +5,16 @@ Est un plugin de démonstration permettant à **S.A.R.A.H** d'interagir avec une
 Toutefois, dans la plupart des montages, les retours d'états de l'arduino ne sont pas en temps-réel et il faut donc envoyer régulièrement des requêtes - en les planifiant éventuellement avec des ``CRON's`` ou des ``Timers`` - 
 pour en déterminer les valeurs.
 
-### Le but de ce module étant de valider:
+#### Le but de ce module étant de valider:
 
 * La communication temps-réel avec **S.A.R.A.H**
 * Le rafraîchissement de portlet.
 
-#### En agissant interactivement depuis:
+----
+
+### Actions:
+
+Vous pouvez agir interactivement depuis:
 
 * Le portlet.
   * Envoi des commandes depuis l'écran du client **S.A.R.A.H**
