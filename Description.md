@@ -76,6 +76,7 @@ L'Arduino peut être équipé d'un écran LCD multiligne qui pourra afficher:
   * Etat des 2 LED's (ON/OFF).
   * Valeur de la résistance du potentiomètre.
 
+> **NOTA**  
 > La plupart des montages à base d'Arduino, sont réalisés dans un but pédagogique.
 Ce plugin relève de cette même volontée et devrait vous permettre de mesurer les possibilités d'interaction entre l'**Arduino** et **S.A.R.A.H**.
 Tout en s'adaptant - facilement - à vos besoins spécifiques d'IOT/Domotique et de leur traitement en temps-réel.
