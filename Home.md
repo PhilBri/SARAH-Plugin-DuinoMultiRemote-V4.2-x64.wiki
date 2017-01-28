@@ -1,6 +1,6 @@
 # <img src="https://github.com/PhilBri/SARAH-Plugin-DuinoMultiRemote-V4.2-x64/blob/master/www/images/duinologowhite.png" style="border:0px" /> DuinomultiRemote
 
-## Voice control of your Arduino with [S.A.R.A.H.](http://encausse.net/s-a-r-a-h)
+### Voice control of your Arduino with [S.A.R.A.H.](http://encausse.net/s-a-r-a-h)
 
 >This application is an add-on for the framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h), an Home Automation project built 
 on top of:
